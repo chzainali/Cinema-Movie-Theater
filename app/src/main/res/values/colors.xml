@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_color">#022064</color>
+    <color name="dashboard_bg">#021735</color>
+    <color name="nav_bg">#c10f27</color>
+    <color name="selected_menu_color">#970923</color>
+<!--    <color name="selected_menu_color">#FB3451</color>-->
+    <color name="light_color">#B39DDB</color>
+</resources>

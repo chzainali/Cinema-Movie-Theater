@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22566211671",
+    "project_id": "cinema-movie-theater",
+    "storage_bucket": "cinema-movie-theater.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22566211671:android:7da3638f29249f3ef0d312",
+        "android_client_info": {
+          "package_name": "com.example.cinemamovietheater"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfY7h6lVSc5qtzx2MD3ghjauKl6Xk46VQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
